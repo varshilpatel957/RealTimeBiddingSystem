@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/jayes/OneDrive/Desktop/Real_Time_Bidding/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/rtb_engine.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -O3 -march=native -pthread -o CMakeFiles\\rtb_engine.dir\\src\\main.cpp.obj -c C:\\Users\\jayes\\OneDrive\\Desktop\\Real_Time_Bidding\\src\\main.cpp",
+  "file": "C:/Users/jayes/OneDrive/Desktop/Real_Time_Bidding/src/main.cpp",
+  "output": "CMakeFiles/rtb_engine.dir/src/main.cpp.obj"
+}
+]
